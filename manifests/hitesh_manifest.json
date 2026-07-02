@@ -1,0 +1,16 @@
+{
+  "persona": "hitesh",
+  "videos": 4,
+  "tutorials": 3,
+  "livestreams": 0,
+  "interviews": 0,
+  "podcasts": 0,
+  "shorts": 0,
+  "other": 1,
+  "totalHours": 13.40388888888889,
+  "topics": {
+    "python": 3,
+    "Code": 1
+  },
+  "lastUpdated": "2026-07-02T10:52:01.497Z"
+}
